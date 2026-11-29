@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070d14">
+  <meta name="description" content="Da Química à Vida — uma edição digital em formato de livro, com notas de revisão científica e editorial página a página.">
+  <meta property="og:title" content="Da Química à Vida — Edição Digital">
+  <meta property="og:description" content="Uma viagem visual da matéria à diversidade da vida, com notas de revisão científica.">
+  <title>Da Química à Vida — Edição Digital</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Da Química à Vida — início"><span class="brand-mark" aria-hidden="true">Q<span>→</span>V</span><span class="brand-copy"><strong>DA QUÍMICA À VIDA</strong><small>EDIÇÃO DIGITAL · ARQUIVO CRONOLÓGICO</small></span></a>
+    <div class="top-actions"><span class="edition-label">EDIÇÃO DE LEITURA</span><button id="notesToggle" class="quiet-button" aria-expanded="true">Notas de revisão <b id="noteCount">—</b></button></div>
+  </header>
+
+  <main id="top">
+    <section class="intro">
+      <div class="eyebrow"><span></span> MATÉRIA · QUÍMICA · SISTEMAS · VIDA</div>
+      <h1>Da matéria ao <em>mundo vivo.</em></h1>
+      <p>Uma leitura página a página da obra original, apresentada como livro digital. As notas laterais assinalam pontos científicos ou editoriais que merecem revisão — sem alterar silenciosamente o conteúdo do PDF.</p>
+      <div class="intro-meta"><span>182 PÁGINAS</span><i></i><span>LEITOR COM EFEITO DE LIVRO</span><i></i><span>NOTAS DE REVISÃO INTEGRADAS</span></div>
+    </section>
+
+    <section class="reader-shell" aria-label="Leitor da obra">
+      <div class="reader-toolbar">
+        <div class="toolbar-left"><span class="live-dot"></span><span>LEITURA</span><span class="toolbar-divider">/</span><span id="sectionLabel">CAPA E INTRODUÇÃO</span></div>
+        <div class="toolbar-center"><button id="prevBtn" class="icon-button" aria-label="Página anterior">←</button><label class="page-jump"><input id="pageInput" type="number" min="1" max="182" value="1" aria-label="Ir para a página"><span>/ 182</span></label><button id="nextBtn" class="icon-button" aria-label="Página seguinte">→</button></div>
+        <div class="toolbar-right"><button id="fullscreenBtn" class="icon-button" aria-label="Ecrã inteiro">⛶</button></div>
+      </div>
+
+      <div class="reader-layout" id="readerLayout">
+        <div class="book-stage">
+          <div class="book-glow"></div>
+          <div id="book" class="book" aria-label="Livro Da Química à Vida"></div>
+          <div id="loading" class="loading"><span class="loader"></span><strong>A preparar o livro</strong><small>182 páginas · imagens em alta qualidade</small></div>
+          <div class="book-caption"><span>DA QUÍMICA À VIDA</span><span id="captionPage">PÁGINA 01</span></div>
+        </div>
+
+        <aside id="reviewPanel" class="review-panel" aria-label="Notas científicas e editoriais">
+          <div class="panel-head"><div><span class="panel-kicker">ACOMPANHAMENTO EDITORIAL</span><h2>Notas de revisão</h2></div><span class="panel-icon">✳</span></div>
+          <div id="reviewContent" class="review-content"></div>
+          <div class="panel-foot"><span class="legend-dot correction"></span> Correção necessária <span class="legend-dot context"></span> Contextualização</div>
+        </aside>
+      </div>
+
+      <div class="reader-bottom"><div class="progress-track"><span id="progressBar"></span></div><div class="bottom-meta"><span id="progressText" aria-live="polite">1 de 182</span><span>ATALHOS: ← → · HOME · END</span></div></div>
+    </section>
+
+    <section class="method-note">
+      <div class="method-symbol">i</div><div><strong>Como interpretar as notas</strong><p>As notas foram consolidadas a partir da auditoria científica e histórica anteriormente realizada e de uma nova leitura da versão PDF agora enviada. Uma nota identifica uma afirmação, data, enquadramento ou elemento gráfico que merece atenção; não significa que toda a página esteja errada. A auditoria anterior não certificou integralmente todas as 182 páginas.</p></div>
+    </section>
+  </main>
+  <footer><span>DA QUÍMICA À VIDA</span><span>UMA LEITURA CRÍTICA · CIÊNCIA, EVIDÊNCIA E HIPÓTESE</span></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

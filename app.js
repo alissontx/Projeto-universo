@@ -136,3 +136,15 @@ window.addEventListener('resize', () => {
   layout.classList.toggle('panel-hidden', hidden && window.innerWidth > 760);
 });
 initBook();
+
+
+/* Botão flutuante para regressar ao topo */
+const backToTopButton = document.getElementById('backToTop');
+function updateBackToTopVisibility() {
+  backToTopButton.classList.toggle('is-visible', window.scrollY > 420);
+}
+backToTopButton.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+window.addEventListener('scroll', updateBackToTopVisibility, { passive: true });
+updateBackToTopVisibility();
